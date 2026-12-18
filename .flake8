@@ -1,0 +1,12 @@
+[flake8]
+max-line-length = 81
+extend-ignore = E203, W503
+per-file-ignores =
+    library_service/settings.py: E501
+exclude =
+    .git,
+    __pycache__,
+    venv,
+    .venv,
+    env,
+    */migrations/*
